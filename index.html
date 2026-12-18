@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO + LINK PREVIEWS (LinkedIn, WhatsApp, X…) ============
+       LinkedIn does not run JavaScript, so these are written by hand.
+       If the site address ever changes, update og:image, og:url and
+       canonical below — see README. -->
+  <title>Carlos Betancourt Matamoros — Financial Analysis & Business Intelligence</title>
+  <meta name="description" content="From spreadsheets to strategy: data analysis and Business Intelligence for finance and business teams. Power BI and Excel portfolio by Carlos Betancourt Matamoros.">
+  <meta name="author" content="Carlos Betancourt Matamoros">
+  <meta name="theme-color" content="#0E0B0C">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Carlos Betancourt Matamoros — Financial Analysis & BI">
+  <meta property="og:description" content="From spreadsheets to strategy: Power BI dashboards and business analysis for finance and business teams.">
+  <meta property="og:image" content="https://carlosbetancourt398-cyber.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Power BI sales dashboard built by Carlos Betancourt Matamoros">
+  <meta property="og:url" content="https://carlosbetancourt398-cyber.github.io/">
+  <link rel="canonical" href="https://carlosbetancourt398-cyber.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-text="skipLink">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__brand" href="#top" aria-label="Home" data-text="person.initials">CB</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden" data-text="navMenuLabel">Menu</span>
+      </button>
+      <ul class="nav__menu" id="nav-menu"></ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal" data-text="hero.eyebrow"></p>
+          <h1 class="hero__name reveal" data-text="person.name"></h1>
+          <p class="hero__focus reveal" id="hero-focus"></p>
+          <p class="hero__headline reveal" data-text="hero.headline"></p>
+          <p class="hero__sub reveal" data-text="hero.sub"></p>
+          <div class="hero__ctas reveal">
+            <a class="btn btn--primary" href="#work" data-text="hero.ctaProjects"></a>
+            <a class="btn btn--ghost" id="cv-link" href="#" download data-text="hero.ctaCv"></a>
+            <a class="btn btn--ghost" id="hero-linkedin" href="#" target="_blank" rel="noopener" data-text="hero.ctaLinkedin"></a>
+          </div>
+          <p class="hero__location reveal" data-text="person.location"></p>
+        </div>
+        <figure class="hero__preview reveal">
+          <a href="#work" class="frame">
+            <img src="assets/img/proyecto-1/01-sales-overview-thumb.jpg" width="900" height="472"
+                 alt="Power BI sales overview dashboard for the NovaHogar case study" fetchpriority="high">
+          </a>
+          <figcaption data-text="hero.previewCaption"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= WORK (rendered from content/projects.js) ================= -->
+    <section class="section section--wine" id="work" aria-labelledby="work-label">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-head__index" data-text="work.index"></span>
+          <h2 class="section-head__label" id="work-label" data-text="work.label"></h2>
+        </header>
+        <div id="projects"></div>
+
+        <!-- ============ POWER BI "PUBLISH TO WEB" EMBED ============
+             Easiest way: paste your link in content/projects.js → links.embed
+             and the site shows the live report automatically.
+             If you prefer to place it by hand, uncomment this block and
+             replace the src with your link:
+
+        <div class="embed reveal">
+          <iframe title="NovaHogar interactive Power BI report"
+                  src="https://app.powerbi.com/view?r=PASTE-YOUR-CODE-HERE"
+                  loading="lazy" allowfullscreen></iframe>
+        </div>
+        ============================================================= -->
+      </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process" aria-labelledby="process-label">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-head__index" data-text="process.index"></span>
+          <h2 class="section-head__label" id="process-label" data-text="process.label"></h2>
+        </header>
+        <p class="section-title reveal" data-text="process.title"></p>
+        <ol class="steps" id="steps"></ol>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--deep" id="skills" aria-labelledby="skills-label">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-head__index" data-text="skills.index"></span>
+          <h2 class="section-head__label" id="skills-label" data-text="skills.label"></h2>
+        </header>
+        <p class="section-title reveal" data-text="skills.title"></p>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-label">
+      <div class="container about">
+        <div>
+          <header class="section-head reveal">
+            <span class="section-head__index" data-text="about.index"></span>
+            <h2 class="section-head__label" id="about-label" data-text="about.label"></h2>
+          </header>
+          <p class="section-title reveal" data-text="about.title"></p>
+          <div class="about__text reveal" id="about-text"></div>
+        </div>
+        <dl class="facts reveal" id="about-facts"></dl>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--wine contact" id="contact" aria-labelledby="contact-label">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-head__index" data-text="contact.index"></span>
+          <h2 class="section-head__label" id="contact-label" data-text="contact.label"></h2>
+        </header>
+        <p class="contact__title reveal" data-text="contact.title"></p>
+        <p class="contact__text reveal" data-text="contact.text"></p>
+        <div class="contact__links reveal">
+          <div class="contact__item">
+            <span class="contact__kicker" data-text="contact.emailLabel"></span>
+            <a class="contact__value" id="contact-email" href="#"></a>
+            <button class="link-btn" type="button" id="copy-email" data-text="contact.copy"></button>
+          </div>
+          <div class="contact__item">
+            <span class="contact__kicker" data-text="contact.linkedinLabel"></span>
+            <a class="contact__value" id="contact-linkedin" href="#" target="_blank" rel="noopener">linkedin.com/in/carlos-betancourt-97532b222</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p><span data-text="person.name"></span> · <span id="year"></span></p>
+      <p class="footer__note" data-text="footer.note"></p>
+      <a href="#top" data-text="footer.top"></a>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" type="button" id="lb-close"><span aria-hidden="true">×</span><span class="visually-hidden" data-text="lightbox.close"></span></button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" id="lb-prev"><span aria-hidden="true">‹</span><span class="visually-hidden" data-text="lightbox.prev"></span></button>
+    <figure class="lightbox__figure">
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" id="lb-next"><span aria-hidden="true">›</span><span class="visually-hidden" data-text="lightbox.next"></span></button>
+  </div>
+
+  <noscript><p class="noscript">This portfolio needs JavaScript enabled to show its projects.</p></noscript>
+
+  <!-- Content first, then the logic that renders it -->
+  <script src="content/site.js"></script>
+  <script src="content/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
