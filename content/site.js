@@ -35,8 +35,7 @@ window.SITE = {
     sub: "Data analysis and Business Intelligence for finance and business teams — clean data, clear dashboards, and recommendations a manager can act on.",
     ctaProjects: "View projects",
     ctaCv: "Download CV",
-    ctaLinkedin: "LinkedIn",
-    previewCaption: "NovaHogar · Sales overview dashboard (Power BI)"
+    ctaLinkedin: "LinkedIn"
   },
 
   work: {

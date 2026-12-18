@@ -148,7 +148,8 @@ h1, h2, h3, h4, h5 { margin: 0; font-weight: 500; }
     radial-gradient(50% 50% at 0% 100%, rgba(58, 18, 25, .6), transparent 70%),
     var(--bg);
 }
-.hero__grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(40px, 6vw, 80px); align-items: center; }
+.hero__grid { display: block; }
+.hero__copy { max-width: 860px; }
 .eyebrow { color: var(--accent); margin-bottom: 28px; }
 .hero__name {
   font-family: var(--serif); font-weight: 500;
@@ -166,8 +167,6 @@ h1, h2, h3, h4, h5 { margin: 0; font-weight: 500; }
 .hero__sub { color: var(--muted); max-width: 52ch; font-size: 1.05rem; margin-bottom: 36px; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
 .hero__location { color: var(--muted); font-size: .85rem; margin: 0; }
-.hero__preview { margin: 0; }
-.hero__preview figcaption { margin-top: 14px; color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
 
 /* Frame used for every dashboard image */
 .frame {
@@ -186,7 +185,6 @@ h1, h2, h3, h4, h5 { margin: 0; font-weight: 500; }
 a.frame { cursor: pointer; }
 
 @media (max-width: 900px) {
-  .hero__grid { grid-template-columns: 1fr; }
   .hero { min-height: auto; }
 }
 
