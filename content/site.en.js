@@ -1,22 +1,38 @@
 /* =====================================================================
-   SITE CONTENT — every text on the page lives here.
-   To translate the site, copy this file (e.g. site.es.js), translate the
-   values (not the keys) and point index.html to the new file.
+   SITE TEXTS — ENGLISH
+   Every visible text of the English version lives here.
+   The Spanish version is in site.es.js (same keys, translated values).
    NOTE: the <title> and Open Graph tags in index.html are read by
-   LinkedIn without running JavaScript, so edit those by hand too.
+   LinkedIn without running JavaScript, so they are edited by hand.
    ===================================================================== */
-window.SITE = {
+window.CONTENT = window.CONTENT || {};
+window.CONTENT.en = window.CONTENT.en || {};
+window.CONTENT.en.site = {
   lang: "en",
+  langName: "English",
+
+  meta: {
+    title: "Carlos Alexis Betancourt Matamoros — Financial Analysis & Business Intelligence",
+    description: "From spreadsheets to strategy: data analysis and Business Intelligence for finance and business teams."
+  },
 
   person: {
-    name: "Carlos Betancourt Matamoros",
+    name: "Carlos Alexis Betancourt Matamoros",
     initials: "CB",
     focus: ["Financial Analysis", "Business Intelligence", "Business Analysis"],
     location: "Nicaragua · Open to remote roles",
     email: "carlosbetancourt398@gmail.com",
     linkedin: "https://www.linkedin.com/in/carlos-betancourt-97532b222",
-    // Put your CV PDF at this exact path (see README):
     cv: "assets/cv/Carlos-Betancourt-CV.pdf"
+  },
+
+  ui: {
+    navLabel: "Main",
+    home: "Home",
+    langLabel: "Language",
+    menu: "Menu",
+    skipLink: "Skip to content",
+    enlarge: "enlarge"
   },
 
   nav: [
@@ -26,8 +42,6 @@ window.SITE = {
     { label: "About", href: "#about" },
     { label: "Contact", href: "#contact" }
   ],
-  navMenuLabel: "Menu",
-  skipLink: "Skip to content",
 
   hero: {
     eyebrow: "Portfolio · Data & BI",
@@ -41,7 +55,6 @@ window.SITE = {
   work: {
     index: "01",
     label: "Featured case study",
-    // Labels used inside every project block
     labels: {
       sector: "Sector",
       tools: "Tools",
@@ -49,7 +62,6 @@ window.SITE = {
       role: "My role",
       question: "The business question",
       context: "Context",
-      data: "The data",
       dataSource: "Source",
       dataPeriod: "Period",
       dataSize: "Size",
@@ -71,6 +83,7 @@ window.SITE = {
     index: "02",
     label: "How I work",
     title: "A simple, repeatable path from question to decision.",
+    exampleLabel: "e.g.",
     steps: [
       { name: "Question", text: "Start with the decision the business needs to make, and turn it into questions that data can answer.", example: "Which products, channels, cities and sellers drive profit?" },
       { name: "Data", text: "Find the right sources, then clean and standardize them so every number can be trusted.", example: "Power Query: fixed currency symbols, text-as-number fields and key formats." },
@@ -84,31 +97,19 @@ window.SITE = {
     index: "03",
     label: "Tools & skills",
     title: "What I work with.",
+    scaleLabel: "out of 5",
     groups: [
-      {
-        name: "Core tools",
-        items: [
-          { name: "Microsoft Excel", level: "Intermediate–Advanced", score: 4 },
-          { name: "Power BI", level: "Intermediate", score: 3 }
-        ]
-      },
-      {
-        name: "Applied in my projects",
-        tags: ["Power Query (data cleaning)", "DAX measures", "Star-schema data modeling", "KPI design", "Dashboard design", "Profitability analysis"]
-      },
-      {
-        name: "Organization",
-        tags: ["Notion", "Trello"]
-      },
-      {
-        name: "Languages",
-        items: [
-          { name: "Spanish", level: "Native", score: 5 },
-          { name: "English", level: "Advanced (Versant)", score: 4 }
-        ]
-      }
-    ],
-    scaleLabel: "out of 5"
+      { name: "Core tools", items: [
+        { name: "Microsoft Excel", level: "Intermediate–Advanced", score: 4 },
+        { name: "Power BI", level: "Intermediate", score: 3 }
+      ] },
+      { name: "Applied in my projects", tags: ["Power Query (data cleaning)", "DAX measures", "Star-schema data modeling", "KPI design", "Dashboard design", "Profitability analysis"] },
+      { name: "Organization", tags: ["Notion", "Trello"] },
+      { name: "Languages", items: [
+        { name: "Spanish", level: "Native", score: 5 },
+        { name: "English", level: "Advanced (Versant)", score: 4 }
+      ] }
+    ]
   },
 
   about: {
@@ -143,6 +144,7 @@ window.SITE = {
   },
 
   lightbox: {
+    label: "Image viewer",
     close: "Close",
     prev: "Previous image",
     next: "Next image",

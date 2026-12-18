@@ -1,11 +1,15 @@
 /* =====================================================================
-   PROJECTS — add a new project by copying one object below.
+   PROJECTS — ENGLISH  (Spanish version: projects.es.js)
+   Add a new project by copying one object below — and add the same
+   project, translated, to projects.es.js.
    Images go in assets/img/proyecto-N/ ; documents in assets/docs/.
    The first project in the list is shown as the featured case study;
    any others are shown below it with the same layout.
    Leave a field out (or empty) and its block simply won't appear.
    ===================================================================== */
-window.PROJECTS = [
+window.CONTENT = window.CONTENT || {};
+window.CONTENT.en = window.CONTENT.en || {};
+window.CONTENT.en.projects = [
   {
     id: "novahogar",
     title: "NovaHogar: Sales & Profitability Dashboard",

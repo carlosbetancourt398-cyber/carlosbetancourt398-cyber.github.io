@@ -8,18 +8,18 @@
        LinkedIn does not run JavaScript, so these are written by hand.
        If the site address ever changes, update og:image, og:url and
        canonical below — see README. -->
-  <title>Carlos Betancourt Matamoros — Financial Analysis & Business Intelligence</title>
-  <meta name="description" content="From spreadsheets to strategy: data analysis and Business Intelligence for finance and business teams. Power BI and Excel portfolio by Carlos Betancourt Matamoros.">
-  <meta name="author" content="Carlos Betancourt Matamoros">
+  <title>Carlos Alexis Betancourt Matamoros — Financial Analysis & Business Intelligence</title>
+  <meta name="description" content="From spreadsheets to strategy: data analysis and Business Intelligence for finance and business teams. Power BI and Excel portfolio by Carlos Alexis Betancourt Matamoros.">
+  <meta name="author" content="Carlos Alexis Betancourt Matamoros">
   <meta name="theme-color" content="#0E0B0C">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Carlos Betancourt Matamoros — Financial Analysis & BI">
+  <meta property="og:title" content="Carlos Alexis Betancourt Matamoros — Financial Analysis & BI">
   <meta property="og:description" content="From spreadsheets to strategy: Power BI dashboards and business analysis for finance and business teams.">
   <meta property="og:image" content="https://carlosbetancourt398-cyber.github.io/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Power BI sales dashboard built by Carlos Betancourt Matamoros">
+  <meta property="og:image:alt" content="Power BI sales dashboard built by Carlos Alexis Betancourt Matamoros">
   <meta property="og:url" content="https://carlosbetancourt398-cyber.github.io/">
   <link rel="canonical" href="https://carlosbetancourt398-cyber.github.io/">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,14 +33,15 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main" data-text="skipLink">Skip to content</a>
+  <a class="skip-link" href="#main" data-text="ui.skipLink">Skip to content</a>
 
   <header class="site-header" id="top">
-    <nav class="nav container" aria-label="Main">
-      <a class="nav__brand" href="#top" aria-label="Home" data-text="person.initials">CB</a>
+    <nav class="nav container" aria-label="Main" data-aria="ui.navLabel">
+      <a class="nav__brand" href="#top" aria-label="Home" data-aria="ui.home" data-text="person.initials">CB</a>
+      <div class="lang-switch" id="lang-switch" role="group" aria-label="Language" data-aria="ui.langLabel"></div>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
         <span class="nav__toggle-bar" aria-hidden="true"></span>
-        <span class="visually-hidden" data-text="navMenuLabel">Menu</span>
+        <span class="visually-hidden" data-text="ui.menu">Menu</span>
       </button>
       <ul class="nav__menu" id="nav-menu"></ul>
     </nav>
@@ -162,7 +163,7 @@
   </footer>
 
   <!-- ================= LIGHTBOX ================= -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" data-aria="lightbox.label" hidden>
     <button class="lightbox__close" type="button" id="lb-close"><span aria-hidden="true">×</span><span class="visually-hidden" data-text="lightbox.close"></span></button>
     <button class="lightbox__nav lightbox__nav--prev" type="button" id="lb-prev"><span aria-hidden="true">‹</span><span class="visually-hidden" data-text="lightbox.prev"></span></button>
     <figure class="lightbox__figure">
@@ -175,8 +176,10 @@
   <noscript><p class="noscript">This portfolio needs JavaScript enabled to show its projects.</p></noscript>
 
   <!-- Content first, then the logic that renders it -->
-  <script src="content/site.js"></script>
-  <script src="content/projects.js"></script>
+  <script src="content/site.en.js"></script>
+  <script src="content/projects.en.js"></script>
+  <script src="content/site.es.js"></script>
+  <script src="content/projects.es.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
